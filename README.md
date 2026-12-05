@@ -119,7 +119,7 @@ If you find RAD useful in your research or applications, please consider giving 
 
 
 ```bibtex
-@article{gao2026rad,
+@article{gao2026rad_neurips,
   title={Rad: Training an end-to-end driving policy via large-scale 3dgs-based reinforcement learning},
   author={Gao, Hao and Chen, Shaoyu and Jiang, Bo and Liao, Bencheng and Shi, Yiang and Guo, Xiaoyang and Pu, Yuechuan and Li, Xiangyu and Liu, Wenyu and Zhang, Qian and others},
   journal={Advances in Neural Information Processing Systems},
